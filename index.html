@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio – Kharisteas Josan Sedi</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+
+  <!-- Leaflet JavaScript -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+</head>
+
+<body>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">Kharisteas</div>
+      <div class="nav-links">
+        <a href="#about">Tentang</a>
+        <a href="#skills">Keahlian</a>
+        <a href="#contact">Kontak</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <img src="https://wallpapers.com/images/hd/steph-curry-with-subtle-smile-vzmg538ysma264gn.jpg" alt="Profile"
+        class="profile-img">
+
+      <h1 class="fade-in">Kharisteas Josan Sedi</h1>
+      <p class="fade-in delay-1">Si ganteng</p>
+
+      <!-- Contact Info Cards -->
+      <div class="hero-contact-cards fade-in delay-2">
+        <div class="hero-contact-item">
+          <div class="hero-contact-details">
+            <span class="hero-contact-label">Email</span>
+            <a href="mailto:zerojosan777@gmail.com" class="hero-contact-link">zerojosan777@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="hero-contact-item">
+          <div class="hero-contact-details">
+            <span class="hero-contact-label">Telepon</span>
+            <a href="tel:+6288888888888" class="hero-contact-link">+628888888888</a>
+          </div>
+        </div>
+
+        <div class="visitor-counter">
+          <div class="visitor-label">Anda adalah pengunjung ke-</div>
+          <div id="visitorCount" class="counter-number" co>0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>Tentang Saya</h2>
+      <p class="about-text">
+        Saya seorang manusia yang sekarang merupakan mahasiswa Informatika angkatan 22 di UKRIM Yogyakarta. Saya suka tidur dan makan serta bengong.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <h2>Keahlian</h2>
+      <div class="skills-grid">
+
+        <div class="skill-card">
+          <span class="skill-icon">🤖</span>
+          <h3>Machine Learning</h3>
+          <p>dikit-dikit</p>
+        </div>
+
+        <div class="skill-card">
+          <span class="skill-icon">🏀</span>
+          <h3>Main Basket</h3>
+          <p>Menengah</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <h3 class="map-title">Lokasi Saya</h3>
+      <div id="map"></div>
+    </div>
+  </section>
+
+  <!-- Social Links -->
+  <div class="social-links">
+    <a href="https://github.com/Kharisteas" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/kharisteas-josan-sedi-94729b345?utm_source=share_via&utm_content=profile&utm_medium=member_ios" target="_blank">LinkedIn</a>
+    <a href="#" target="_blank">Instagram</a>
+    <a href="#" target="_blank">Twitter</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
